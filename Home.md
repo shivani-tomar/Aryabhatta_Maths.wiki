@@ -10,7 +10,7 @@ List of puzzles are given below : -
 * [Garden_problem](https://github.com/shivani-tomar/Aryabhatta_Maths/tree/master/Garden_problem)
 * [Jack_sparrow_problem](https://github.com/shivani-tomar/Aryabhatta_Maths/tree/master/Jack_sparrow_problem)
 * [Month_problem](https://github.com/shivani-tomar/Aryabhatta_Maths/tree/master/Month_problem)
-* [Mountain _Problem](https://github.com/shivani-tomar/Aryabhatta_Maths/tree/master/Mountain _Problem)
+* [Mountain _Problem](https://github.com/shivani-tomar/Aryabhatta_Maths/tree/master/Mountain%20_Problem)
 * [Purchasing_problem_1](https://github.com/shivani-tomar/Aryabhatta_Maths/tree/master/Purchasing_problem_1)
 * [Purchasing_problem_2](https://github.com/shivani-tomar/Aryabhatta_Maths/tree/master/Purchasing_problem_2)
 * [Staircase_problem](https://github.com/shivani-tomar/Aryabhatta_Maths/tree/master/Staircase_problem)
